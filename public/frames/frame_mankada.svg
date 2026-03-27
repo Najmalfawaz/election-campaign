@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <!-- Mask to punch out the circular photo area (transparent) -->
+    <mask id="frameMask">
+      <rect width="1080" height="1080" fill="white"/>
+      <!-- Main circular photo cutout -->
+      <circle cx="540" cy="430" r="320" fill="black"/>
+      <!-- Small secondary circle (bottom right - candidate photo) -->
+      <circle cx="870" cy="760" r="110" fill="black"/>
+    </mask>
+
+    <!-- Orange gradient for border/background -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </radialGradient>
+
+    <!-- Pattern for decorative dots on the border -->
+    <pattern id="dotPat" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="3.5" fill="#FF6B00" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- ===== BACKGROUND FILL (will show as border around cutouts) ===== -->
+  <!-- Outer background layer - deep orange/amber -->
+  <rect width="1080" height="1080" fill="url(#bgGrad)"/>
+
+  <!-- Decorative dot overlay on bg -->
+  <rect width="1080" height="1080" fill="url(#dotPat)"/>
+
+  <!-- Bottom blue banner strip -->
+  <rect x="0" y="780" width="1080" height="300" fill="#1e3a8a" opacity="0.95"/>
+
+  <!-- Orange accent bar at top of blue banner -->
+  <rect x="0" y="780" width="1080" height="8" fill="#FB923C"/>
+
+  <!-- White text area in blue banner -->
+  <rect x="40" y="800" width="700" height="255" rx="0" fill="transparent"/>
+
+  <!-- Main title text in banner -->
+  <text x="380" y="875" font-family="Arial, sans-serif" font-size="52" font-weight="900" fill="white" text-anchor="middle" dominant-baseline="middle">مَنكَدَ നിയോജകമണ്ഡലം</text>
+  <text x="380" y="940" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#FCD34D" text-anchor="middle" dominant-baseline="middle">Mankada Constituency</text>
+  <text x="380" y="995" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="white" text-anchor="middle" dominant-baseline="middle">msf · UDF</text>
+
+  <!-- ===== FRAME OVERLAY (masks out photo circles, leaves border) ===== -->
+  <!-- This is the main frame that sits ON TOP of the photo -->
+  <rect width="1080" height="1080" fill="url(#bgGrad)" mask="url(#frameMask)"/>
+  <rect width="1080" height="1080" fill="url(#dotPat)" mask="url(#frameMask)" opacity="0.6"/>
+  <rect x="0" y="780" width="1080" height="300" fill="#1e3a8a" mask="url(#frameMask)" opacity="0.95"/>
+  <rect x="0" y="780" width="1080" height="8" fill="#FB923C" mask="url(#frameMask)"/>
+
+  <!-- Banner text repeated on top layer so it's always visible -->
+  <text x="380" y="875" font-family="Arial, sans-serif" font-size="52" font-weight="900" fill="white" text-anchor="middle" dominant-baseline="middle">മങ്കട നിയോജകമണ്ഡലം</text>
+  <text x="380" y="940" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#FCD34D" text-anchor="middle" dominant-baseline="middle">Mankada Constituency</text>
+  <text x="380" y="995" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="white" text-anchor="middle" dominant-baseline="middle">msf · UDF</text>
+
+  <!-- ===== DECORATIVE RINGS around the main circular cutout ===== -->
+  <!-- Outer ring - dashed orange -->
+  <circle cx="540" cy="430" r="332" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="18,9"/>
+  <!-- Main ring border -->
+  <circle cx="540" cy="430" r="320" fill="none" stroke="#FB923C" stroke-width="12"/>
+  <!-- Inner accent ring -->
+  <circle cx="540" cy="430" r="308" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="10,8"/>
+
+  <!-- Decorative ring around secondary circle -->
+  <circle cx="870" cy="760" r="120" fill="none" stroke="#FB923C" stroke-width="8"/>
+  <circle cx="870" cy="760" r="130" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="8,6"/>
+
+  <!-- ===== TOP-LEFT BADGE AREA for party logo ===== -->
+  <rect x="30" y="30" width="160" height="160" rx="18" fill="#1e3a8a" opacity="0.9"/>
+  <rect x="34" y="34" width="152" height="152" rx="15" fill="none" stroke="#FB923C" stroke-width="3"/>
+  <text x="110" y="100" font-family="Arial, sans-serif" font-size="44" font-weight="900" fill="#FB923C" text-anchor="middle" dominant-baseline="middle">UDF</text>
+  <text x="110" y="148" font-family="Arial, sans-serif" font-size="16" fill="white" text-anchor="middle" dominant-baseline="middle">Kerala</text>
+
+  <!-- ===== TOP-RIGHT corner accent ===== -->
+  <polygon points="1080,0 860,0 1080,200" fill="#1e3a8a" opacity="0.6"/>
+  <text x="980" y="60" font-family="Arial, sans-serif" font-size="18" fill="white" text-anchor="middle" transform="rotate(45, 980, 60)">msf</text>
+
+  <!-- Decorative corner ornaments -->
+  <rect x="200" y="30" width="105" height="5" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="200" y="42" width="65" height="5" rx="2.5" fill="#FB923C" opacity="0.8"/>
+  <rect x="775" y="30" width="105" height="5" rx="2.5" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="815" y="42" width="65" height="5" rx="2.5" fill="#FB923C" opacity="0.8"/>
+</svg>

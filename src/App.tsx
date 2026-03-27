@@ -6,10 +6,11 @@ import { getCroppedImg, mergeImageAndFrame } from './utils/canvasUtils';
 import type { Area } from './utils/canvasUtils';
 import './index.css';
 
-// Add your frame paths here
+// Add your frame paths here — put PNG/SVG files in public/frames/
 const AVAILABLE_FRAMES = [
+  '/frames/frame_mankada.svg',
   '/frames/frame1.svg',
-  '/frames/frame2.svg'
+  '/frames/frame2.svg',
 ];
 
 // New flow: FRAME → UPLOAD → CROP → PREVIEW+DOWNLOAD

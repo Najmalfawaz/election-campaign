@@ -26,9 +26,15 @@ export const ImageCropper: React.FC<ImageCropperProps> = ({ imageSrc, onCropComp
   const [zoom, setZoom] = useState(1);
   const [croppedAreaPixels, setCroppedAreaPixels] = useState<Area | null>(null);
 
-  const onCropCompleteHandler = useCallback((croppedArea: Area, croppedAreaPixels: Area) => {
-    setCroppedAreaPixels(croppedAreaPixels);
-  }, []);
+  // const onCropCompleteHandler = useCallback((croppedArea: Area, croppedAreaPixels: Area) => {
+  //   setCroppedAreaPixels(croppedAreaPixels);
+  // }, []);
+  const onCropCompleteHandler = useCallback(
+    (_croppedArea: Area, croppedAreaPixels: Area) => {
+      setCroppedAreaPixels(croppedAreaPixels);
+    },
+    []
+  );
 
   const handleConfirm = () => {
     if (croppedAreaPixels) {
