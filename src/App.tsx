@@ -8,9 +8,10 @@ import './index.css';
 
 // Add your frame paths here — put PNG/SVG files in public/frames/
 const AVAILABLE_FRAMES = [
-  '/frames/frame_mankada.svg',
-  '/frames/frame1.svg',
-  '/frames/frame2.svg',
+  '/frames/1.png',
+  // '/frames/frame_mankada.svg',
+  // '/frames/frame1.svg',
+  // '/frames/frame2.svg',
 ];
 
 // New flow: FRAME → UPLOAD → CROP → PREVIEW+DOWNLOAD
@@ -131,8 +132,8 @@ function App() {
             selectedFrameIndex={selectedFrameIndex}
             onSelectFrame={setSelectedFrameIndex}
             isLoading={false}
-            onDownload={() => {}}
-            onBack={() => {}}
+            onDownload={() => { }}
+            onBack={() => { }}
             previewUrl={null}
             mode="select"
             onConfirmFrame={handleFrameSelected}
@@ -168,7 +169,7 @@ function App() {
             onBack={handleBackToCrop}
             previewUrl={finalPreviewUrl}
             mode="preview"
-            onConfirmFrame={() => {}}
+            onConfirmFrame={() => { }}
           />
         )}
       </main>
